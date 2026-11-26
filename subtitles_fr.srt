@@ -1,0 +1,11 @@
+1
+00:00:01,200 --> 00:00:08,255
+En mille neuf cent quatre-vingt-seize, Enron ne vaut que vingt et un dollars. En quatre ans, l’action s’envole à plus de quatre-vingt-dix dollars.
+
+2
+00:00:10,200 --> 00:00:15,624
+Wall Street l’élit entreprise la plus innovante. Mais les profits masquent des milliards de dettes cachées.
+
+3
+00:00:21,200 --> 00:00:26,475
+En octobre deux mille un, la vérité éclate : en deux mois, le titre s’effondre à vingt-six cents.

@@ -1,0 +1,5 @@
+[
+  { "id": "v1", "t": 1.2,  "voice": "fr-FR-HenriNeural", "rate": "+8%", "text": "En mille neuf cent quatre-vingt-seize, Enron ne vaut que vingt et un dollars. En quatre ans, l’action s’envole à plus de quatre-vingt-dix dollars." },
+  { "id": "v2", "t": 10.2, "voice": "fr-FR-HenriNeural", "rate": "+8%", "text": "Wall Street l’élit entreprise la plus innovante. Mais les profits masquent des milliards de dettes cachées." },
+  { "id": "v3", "t": 21.2, "voice": "fr-FR-HenriNeural", "rate": "+8%", "text": "En octobre deux mille un, la vérité éclate : en deux mois, le titre s’effondre à vingt-six cents." }
+]

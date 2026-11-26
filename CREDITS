@@ -1,0 +1,10 @@
+# Credits — Enron : L'illusion à 90 dollars (Data Storytelling)
+
+## Fonts
+- Newsreader, Google Fonts — SIL Open Font License 1.1 (OFL)
+- Caveat, Google Fonts — SIL Open Font License 1.1 (OFL)
+- IBM Plex Mono, Google Fonts — SIL Open Font License 1.1 (OFL)
+
+## Voice & Audio
+- Microsoft edge-tts (`fr-FR-HenriNeural`)
+- Procedural sonification & foley (`core/audio/sfx.py`)
